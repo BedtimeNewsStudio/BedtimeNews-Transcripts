@@ -1,6 +1,6 @@
 # 睡前消息编辑部 马前卒工作室 视频节目文稿
 
-[![License: MITNC](https://img.shields.io/badge/License-MITNC-6e7781?style=for-the-badge&labelColor=1f2328)](LICENSE)
+[![License: MITNC](.github/badges/license.svg)](LICENSE)
 
 ## 在线阅读 - [bedtime.blog](https://bedtime.blog)
 

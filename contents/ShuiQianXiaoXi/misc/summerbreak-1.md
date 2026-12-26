@@ -1,6 +1,6 @@
 # 【睡前消息2023暑假版1】拉泰国一把，对中国有好处
 
-发布日期 2023-06-09 | [YouTube](https://www.youtube.com/watch?v=KZx-rivDa90) | [Google Drive（非官方补档）](https://drive.google.com/file/d/1cwbBuhIJABR3zXAgEBQJTuOGDtd3-Fhp/view?usp=sharing)
+发布日期 2023-06-09 | 下架 | [YouTube](https://www.youtube.com/watch?v=KZx-rivDa90) | [Google Drive（非官方补档）](https://drive.google.com/file/d/1cwbBuhIJABR3zXAgEBQJTuOGDtd3-Fhp/view?usp=sharing)
 
 ## 正文
 

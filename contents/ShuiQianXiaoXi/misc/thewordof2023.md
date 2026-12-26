@@ -1,6 +1,6 @@
 # 睡前消息年度汉字：苔
 
-发布日期 2023-12-31 | [B站（非官方补档）](https://www.bilibili.com/video/BV1a5411z7tw) | [Google Drive（非官方补档）](https://drive.google.com/file/d/1nLy_vxhm6kZMI58dcDbqcwFUs4D0H3u8/view?usp=sharing)
+发布日期 2023-12-31 | 下架 | [B站（非官方补档）](https://www.bilibili.com/video/BV1a5411z7tw) | [Google Drive（非官方补档）](https://drive.google.com/file/d/1nLy_vxhm6kZMI58dcDbqcwFUs4D0H3u8/view?usp=sharing)
 
 ## 正文
 

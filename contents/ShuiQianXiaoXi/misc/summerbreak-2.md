@@ -1,6 +1,6 @@
 # 【睡前消息2023暑假版2】《天空之城》需要续集，小镇青年都是编剧
 
-发布日期 2023-06-21 | [YouTube](https://www.youtube.com/watch?v=A8OffSQPnuk) | [Google Drive（非官方补档）](https://drive.google.com/file/d/1BP8FeC-fv1kaX6SFYeZkD_RRHLm-HY0e/view?usp=sharing)
+发布日期 2023-06-21 | 下架 | [YouTube](https://www.youtube.com/watch?v=A8OffSQPnuk) | [Google Drive（非官方补档）](https://drive.google.com/file/d/1BP8FeC-fv1kaX6SFYeZkD_RRHLm-HY0e/view?usp=sharing)
 
 ## 正文
 

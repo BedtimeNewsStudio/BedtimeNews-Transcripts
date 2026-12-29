@@ -1,0 +1,78 @@
+---
+source_url: "https://guoxue.ifeng.com/c/7heos5rivRc"
+captured_at: 2026-12-29T01:26:55Z
+title: "这篇不过百字的墓志铭 却记录着苏轼乳母的一生_凤凰网"
+tool: firecrawl
+---
+
+> **网页快照**：2026-12-29 01:26 UTC 抓取自 [原始页面](https://guoxue.ifeng.com/c/7heos5rivRc)（工具：firecrawl）。
+
+# 这篇不过百字的墓志铭 却记录着苏轼乳母的一生
+
+澎湃新闻网
+
+2018年11月08日 09:14:32
+
+##### [5人参与](https://gentie.ifeng.com/c/comment/7heos5rivRc) [3评论](https://gentie.ifeng.com/c/comment/7heos5rivRc)
+
+[![](https://x0.ifengimg.com/feprod/c/2026_5_13/14_26_43/jd.png)京东·点进立减](https://extdd1.browser.360.cn/browser/clk?m=i8d6d6r3G6kZIAoUGC3H_hvYP83AEra9GBKmEMej--wE9DPKTB3qZR7-6o94U_OXSqxCyIx3lmr0BB6fLEDSvGLDwd81jc2hTqkjnLDWPBrV6mM2Z8cF7xBS-ujOiE6XuBDPZPNz-ToJdFNOCsH4ogF9q4nv_2oK9AqjWL5G-nVYnsOd8hG5Ws2duIShINvLRz8wpu8vXCUEID33_G-wOVThGQbqnmbdzZaZssemm-wJLJAPAmvGnd6hpspuDR_uE767E2s8aPRGBPYHPN7KJsrfE0UGqQ4cSuikSNAeJnMA4tKq0WXRcxJQ0UVLQoMr4l4u9fVUVLGBWFDyUhlRu0c6RNP7yqpvzsEijBXXK8AC97eG2Ox-9_K3psSMcTsNzhmIOeDMhi8W5cLDbfbmWMjYxhusvd7rtWRsLZ05MoINenp19V-f3xWdD7QtDReU_EaIHB2d2zflbyTvzrvD7DhwUYPPdRNqjqcDZv7sML8rGhf0vrFPnb12TQ3rQ21bJe_tDeimgmhoGq-8kdkAseKI5GzRT_nuVgB5i2KdeHI4V3xsFLnhTh6qkfl-4hxH8_ximEi5Z1iYk-O0CwGPRNRHTQY3UI1-cCmhLDDwPSwFcOt3R4vnt3ZiTg2SHE9IAz94RR4lzAMjdkjQYcccaCPJ8sQDolJuY1_WXMc6FAhOBQGblw-Sh7iUmJxoDCFhax-ZsV27ehvO40DcmiPBVNQvNasaspoYdB_Reict50Oj17U-gpVkErBTNah0O4gl033Uw4M_sDs__RTIhdSdeGOOIwvgWG-mm0-0z80-vdCJv-Bs5gN6y1BTWPbF4i0iuIWfaWqpOrOBAcX0U4umReKLox3ssJN8xyMYBnNpsbeewbJItJPqv9niCQT6QudX9jSG8LN0dZCZw7aJhwJRydFDPXyoyjfU1SPi_3uioP5W0jqlq3NJaEAJkc-iiljXmIymUtDk13JQ2FghCIoQTA7oANj3zbqnAX89wdJ1p4CtZjTtS9VC9abhHn-7cXVo2QRsmiQv2IgWfnqOcd1qypDjvVETuKwFNqiJ2OHy_gsz5t5rI4hxTjTPQi70OIu_-YL8hj-mWF3O08I_9qAOLaweZ1KDaudRElL-aMf52-cLRD-Y699kWP4FSe24Fo1CdP2UZfLcqjM4fL-O5QIUCoPelg_tcN6KM6ZUfbl0qZBEnYPJlfirJwSYgLbVltWKjkWrI945ZP9w0K08BJJ7HXNpG62DiUYJrvtVR8HKDb26ZWjBIlOruLIrzgpgCHNEf0GgS--fMWQ4RaAlKXmlV4ZRkHUz_IJnmcJWhHKVl-jHwZmIbHpjw2t8QVqUpj3hDgvTl3HIoW_G98HRKRLWMAY-odb8iKZxjalWyjesCyNZgGNfP_bLqGXR4yX9DZ1k6j7OV7YFvx58Ci_oAYPi0wmyKq2faeeoCJAKIeKfISaig_HM6Il7IgETvpBryZYLQ048WCFmKlQhjgoTbBblIh7rjbybApuw2mU74lCqv6ubFapZCsgK6pUUmheg48QOiZLm1yzBymIh0TgtOhPJECs-u5lkQx3BGQnyXt-VxdIj9LR8NB5cQfXBpqsV944-QajyHV0_huc8HKYJ-qFJwCb7BsuYEJGSIIqykBZVKXw8m0p7jsW2GwPK5EXBac4F-SITJWgWw5J7hN62wbfxgw9ZYoBQabqa8zI52eYVfiqqYT6ZIyJrKM4nb-jBvPmFD_cwGutsL8ec43KpgU-WgaPsnks1Kv_f8mnSWaxuWeKthQU7uZoQYCRl-99afPpQdvWyV3yej3VvWNHfosmj3uDeqx_JAkpWgpEI3mMNenRwbw3WsnWfaZgxI5jtfF0jzGuysuMhq2oiNlZHlWVpvStU3ZNEUDyt_vozYwrWWwgCnLffuNPpuxZyTc6ftKYlXnk1pWddH2rIWJiUylZofFHW4E9xgdBEZzu-EZHZSO0soOVqPgXseEybwxEzA__hv35lv5Siugk55Ak4_sEZKaTIbNdnPquvDNr9b6erRiRr0Ig-u7uLxBEgLuK5d7CcRMUk7wyhgJsQO0-olp7QS7NwwbPRL8MIAX0kSER6Oe5yN_7VrQlCXQsspJwuURohkePsNkurr8qzmWxqvrpFMMXFz27nUWTTIqQEJPFRSdbTAAWuqM0NdMMVr4YEpx6UFmwEC-TmuHt4splDkF9Q0s9-s_TxOBt4HItIFifnCCN84ylm0eiaYLiq4cOZ6zvJ5Cq7zycEAhTYiBpCZENt3RuXXIIdX5XBnW4Cn-ZsisP9_DWFmdHEStnMztFjpbAgM7AzUR6jK8MrHQb6j9C-zk6G_l52BCILYn9KQ0byLBCu-k4Xi8DBZlmzseq_R4rY5b7DT6SP5U-iH4CHUAGOheOhbTRfvsB40FpwQl3pewpsq_7y9y7w8o_TuDR2dtWQtbm0_W4yZulgSDUhJ2yXBCTM4g3PYO44FW6YqYuabcwUkrSuoGr3Aif8EGLKMZSTNgjH-9rdM5ogA_c_l8FgzUQU527YSOyMYbKSQ8VFZydq-0MzChCeErqqJCL9ePOjiC9-q8SXDYZnYcrLO3IcsaAru1p83CLHD8suPVZgxm_8-cFvKk-8fRq7fZZ452ZKyVub_jRspXQOLRKYJ7cOuXP05RA)
+
+[![](https://x0.ifengimg.com/feprod/c/2026_5_13/14_26_43/1688.png)1688·工厂直供](https://extdd1.browser.360.cn/browser/clk?m=ic78eHIh2-koul7_0WXfIrUeSJ-ecQZ-1kv7mF3LpdjAT8TX2mjUIUPTijufZEprCEACtqy-nNLRdpVadx00LCUU7OW8CtAUj7vo2VI43aWJeHg4PiC9MohML07_ZfLqunzmjmneAkOh-F0TXaL9dt9aS5o8XaP-5TkxtzrO0JeF604TZwcNPeRXduiuvV8oL6_FR4BT9wU0msu40YsXwpNCoxQo1MwRWrAZkPXXXzT16gvPV-WruPN6hxMpdJKF3y0UuoNePRksL6rEPnmGB_OylKqJMU27t2Kv51NOR52RmPKTkwtImbTHi_HKyYK0Tgi-Veu09nQe_M9e5WT7JJl3QVXH-Gv3Buje_G4xDc838Yt2BWuq3NA3aZfK9s-uTZ-m_iiwm7w8txhOzWTcdYarsuTGgg_SKCrcc5dlZ7dqvia3zNmo2PGLr42Emhu0P1775_ZW-WIFH80dIlEDJ9eWwWYOZYIK9LDCDpJkhoPuNhAivu8fZy6cIdu41qTJzCRuRrhph6AxRZ9FIl98oxE5XDCCAUN_63Fjy8fFaGVWG4xQ0LiZ0b3IUQZ8sk7HG5P_dZpQZrGhpxojgxwlPRrTaCRACUPqELbICeeU9sboZ3Y3j2BCHH4-1Xd0DBmFi2fZYO1D9ILf26hSsQJ0kppl9vCDcCNNRKIO6bjU7XMcR4JECXw_zv4-2V0WaCw8Wvbuz9STxrXHbu3zfb1n_9SjSAMXUTdhfILl9UNl-73gXgrrbTFTULEiPdA9WIC7Adtcop8cTBHSTRshZwPpcWCd3S4CErACOOFq3S741AA3oAdzWCsP0aJ_YrM0U4bgjeIlkuzqAnvNJ91-4OyiQH0lsv-x7Iwtm692nzCz3Q9w38nOqFGJ6J-EH1X2weeMXowCoHZCU5yvWkLENVaQ25DTd51ktvVBxkVAr281sOT9ZDdF61rwNf6LqmmCJGxq9ksorluYGqSdumTG55ZZ9sQ9QDSSQ4OvStXCY-w_zafIIwLz8bzjghDx9y-LYQZyJilL2P3-VlolOE8vtIv6qzrWSsaR8XhbNg6-UH8njpEqVKiKF5aOPmHXaziCxAhYqAxol6EJKvIz1_cZCLvuEkEc8_dfTYBFiJOgxvYmb-1WuyjlhByJPKirEZz-vIiejAU4MR8rc59-dwWeUfpArzNLCIOtiEPKxB-qTvHQKPKPjusGV0ikoQ_L34WTvnqwlsCPA4iCpqtUvwlASI1nyO2HGDNOqCtIoQPu4QrtI3ilGMNeugjTiUuRyJT6pmx5r6d0K417WncLz0MgLukeYJmbITrIqkVk81WyUKOrQ4T6rBlwcvXKisM6mpLr7FRL0z7KnCV-HWpNeYaSyzsAsMH7Z8QmFjhnZvcd9lH2bnsPTfmKLwf4cTgPrPC3Y0drMu7o7qhcVeomy2_P7zguyWbYACbBorUZbObYxupLqAg9DhOO5AKeGyh8L4-iVfFhLJ-KHV_BjAH3YkZhYFeiaKj1b6Y5dwTqe52vpIX1kBTAEt77EOFvwHQZDDZYYxem0UQJx_WJxnfTDvZqCjZqmEzd5kSV5Ib7TTgle2DvuLe0CbwHC0xWWofk28ELFVMt7rl5aBoy9F507AuEZE80oqcP656QJlzlkPH_0QS6yv96HzilZ1nIL2VfC0FVp-Yx8ILPux1J_kqeLFQSHgzXEKh71wi9V1YtCqOP98HPGf7aSeqLYI6fTamiWG2h9OlQJ0i0M13riM0r7wbyoZCWdTO3QcbEZ8b1q6ABh94xe4vkW5kUb-KfjGg_QEJoStlzejhb8aJ4Jjv_j6IUxW_7MoENLDSH2dJyxalPXQunN8uNGdr2hBtLv0WZSI_KowqVH-v4l9BwbUVhx9PfhFBSvmbXqifvlyr6tTIILudVSl4N4VX9mZ_F2aV2QBVkb7lQA8l3WAKh9S1qxW899fgU7c4OxUHgGhti4sR7WqgL14zAbt1-Fu8SOA15_ocEQjTUZG73UkRy1CkCHeDn5hnAIfUa6-xGXkQBSz3_zzuQFP2T26FKLMSsXNKOUSaLTkAjBYgk5FbAIt8-cQWtaHvJSTTu7c-K-BmiwwqDLkRc7ffW_SY4DfUTqLcFD_ry-a1Ldo9Ygoe5yRuxhjg3KRDLp4-DWm7Eg8AtaCvP_sVlqiLJF3uK9UMosf1ouklBlDl5Xpvl4Xc7YjywhEljO7hiIcGEFOmwcgMs-wTL1ExqsWYFTIE_8BGHjaKD5rA9a32NyWed3WRPAK9Pb6Clzs7-H2j--lA-zHBxoLPGkxKmWTilSwNHHnGFXuTZtiXezCNK5UqUjHhCUKJqTyAdQpls)
+
+[![](https://p2.ssl.qhimg.com/t110b9a9301d0542dfaa5af99ec.webp)360AI・实用工具](https://aitab.360.cn/newtab.html?djsource=4V07HE&search=3031524)
+
+![](https://x0.ifengimg.com/feprod/c/2023_1_17/16_21_21/1.png)
+
+任采莲（1009-1080），这位距离我们已近千载的普通宋代女性，由于身为大文豪苏轼的乳母而有幸被后人所知。但关于她的一生，我们仍然知之甚少，只能从苏轼这篇不过百余字的《乳母任氏墓志铭》中管窥：
+
+赵郡苏轼子瞻之乳母任氏，名采莲，眉之眉山人。父遂，母李（氏）。事先夫人三十有五年，工巧勤俭，至老不衰。乳亡姊八娘与轼，养视轼之子迈、迨、过，皆有恩劳。从轼官于杭、密、徐、湖，谪于黄。元丰三年八月壬寅，卒于黄之临皋亭，享年七十有二。十月壬午，葬于黄之东阜黄冈县之北。铭曰：
+
+生有以养之，不必其子也。死有以葬之，不必其里也。我祭其从与享之，其魂气无不之也。（《苏轼文集》卷一五，以下简称《墓志铭》）
+
+![](http://p2.ifengimg.com/a/2018_45/38b96e240edad94_size84_w400_h495.jpg)
+
+《乳母任氏墓志铭》拓片，取自台北史语所数位典藏资料库
+
+透过《墓志铭》，我们可以获得的信息如下：死者为苏轼的乳母任氏，名采莲，四川眉山人。父亲叫任遂，母亲姓李。任氏是苏轼母亲的婢女，侍奉苏母三十五年，她哺育过苏轼姐弟，又照看了苏轼的三个儿子，对苏家三代皆有恩劳。她还曾跟随苏轼宦游，到过杭州、密州、徐州和湖州，最后在元丰三年（1080）八月壬寅，死在了苏轼贬谪的黄州，享年七十二岁。从铭文看，任氏生前大概曾有生育，但可惜并没有得到子女的孝养，死后非但未能归葬故里，甚至连定期的祭奠都难以获得。不过，这些在苏轼看来，皆可用更豁达的态度对待之：生养不必其子，死葬不必其里，祭奠从与享之，魂气无所不至。
+
+关于任氏，《墓志铭》所能告诉我们的至此而止。但如果充分考虑到任氏的特殊身份，即她与苏家三代老小的关系，那么我们对于任氏的个人生命历程就会有更为丰富的认识，也易作较为切近的体察。
+
+《墓志铭》言，任氏卒于元丰三年八月壬寅，享年七十二岁。由此推算，任氏当生于公元1009年，即宋真宗大中祥符二年。
+
+任氏孩童时的情况，不得而知，或长于自家，或长于程家。司马光撰写的《苏主簿夫人墓志铭》（《温国文正司马公文集》卷七六，以下简称《程夫人墓志铭》）谓：“夫人以嘉祐二年四月癸丑终于乡里，其年十一月庚子葬某地，年四十八。”案嘉祐二年（1057），任氏四十九岁，程夫人四十八岁，任氏年长程夫人一岁。又，《墓志铭》言任氏事先夫人三十有五年。而先夫人程氏终年四十八岁，可知任氏十五岁时始侍奉十四岁的程氏。另据《程夫人墓志铭》载：“夫人姓程氏，眉山人，大理寺丞文应之女。”则程氏为眉山大户，无疑。任氏亦为眉山人，且其父名母姓俱知。以此而论，任氏似乎是先长成于自家而后才归于程家为婢。
+
+任氏的少女时期当是在程家作婢女度过。按《程夫人墓志铭》载“（夫人）生十八年归苏氏”，则任氏亦当于是年（天圣五年，1027）随程氏到苏家，时年十九岁。
+
+任氏既归苏家，仍事程氏。景佑二年（1035），苏洵幼女生，此女即是《墓志铭》所言“亡姊八娘”。八娘生后次年（景佑三年十二月十九日，1037.1.8），苏轼生。苏轼姐弟出生后，任氏受命哺乳喂养，时年二十七八岁。而在此之前，程氏已先后为苏洵生下二女一男。
+
+任氏既然可以乳养苏轼姐弟，可知在此阶段任氏当有孕育。但任氏夫家为谁，不得而知。丁传靖《宋人轶事汇编》卷一二“蜀有彭老山”条下云：“东坡乳母任氏名采莲，子由保母杨氏名金蝉。东坡所作两铭（指《乳母任氏墓志铭》与《保母杨氏墓志铭》，俱收于《苏轼文集》卷一五），皆无夫姓，当即是老苏妾。于任氏谓事先夫人三十五年，卒时年七十二。然则为苏妾时，年三十八矣。”如按此言，任氏或为苏洵之妾。然任氏哺育苏轼姐弟，年岁尚在二十七八，且此时当已有孕育。按常理言，苏洵不应迟至十年后才纳任氏为妾。又，任氏与苏洵同岁，《宋史·苏轼传》谓“（轼）生十年，父洵游学四方”，后因洵父序卒，苏洵方才归蜀。以此观之，苏洵三十八岁前后，纳妾的条件很难具备。若任氏果为苏洵之妾，则嫁时年岁或在二十八岁更妥。
+
+另据《保母杨氏墓志铭》云：“先夫人之妾杨氏，名金蝉，眉山人。年三十，始隶苏氏，颓然顺善也。为弟辙子由保母。年六十八，熙宁十年六月己丑，卒于徐州。”准此，杨氏当生于大中祥符三年（1010），与程夫人同岁，小苏洵一岁。或言杨氏为苏洵之妾，王初桐《奁史》卷一四《眷属门一·保傅乳母》引《东坡集》谓：“苏老泉之妾杨氏名金蝉，为子由保母。”若按此说，杨氏三十岁始为苏洵所纳，且此前并不在苏家为婢。而是年（宝元二年，1039）苏辙生。如此事实，颇让人怀疑杨氏与苏辙的特殊关系：苏辙或不排除是杨氏所生（中外学界均有此种假说，但也有反对意见）。以此推之，任氏或也如此，故言其纳为苏洵之妾，当在苏轼出生之年为妥。但细察《墓志铭》云云，任氏为苏洵之妾的可能性并不是很大。任氏事程夫人前后凡三十五年，所谓“工巧勤俭，至老不衰”，似乎并无间断，而这一点杨氏是不同于任氏的。综观《保母杨氏墓志铭》，只言其为苏辙保母，并未述及杨氏侍奉苏母及其劳苦之事。如若二人同为苏洵之妾，为何会有如此差别？因此，任氏的婚姻可能另有隐情。
+
+通常来说，乳母都是雇佣或买自那些刚刚生育且身体康健的下层妇人。显然，任氏并不是苏家临时为了喂奶而从民间招来。陈盛韶《问俗录·奶丫头》载：“使女终其身，主人不嫁卖，不管束，听其野合，不以私胎为嫌，生女或致之死，生男或所私者抱去；不则，主人仍育为奴。于是丫头有奶，乳哺四雇，别其名贵其值，曰奶丫头。”任氏本人虽不是“奶丫头”，但上引记述对于任氏之婚姻情状，或可供参照。即：任氏在此期间与外人有染，怀有身孕，恰逢苏轼姐弟相继诞生，苏母遂命任氏乳之。当然，还有一种可能是程氏为了分担自己哺育长子景先与二女以及操持家业的重任，而事先安排了任氏的婚事，并借其哺乳期来喂养苏轼姐弟。至于任氏的子女是否产下，难以确言。但可以肯定的是，即便生下子女，他（她）们也都未能侍养在任氏的身边（可能早夭，也可能是抱给了他人），故任氏此后的生活重心仍落在苏家。
+
+![](http://p3.ifengimg.com/a/2018_45/c2c5c10c4ce7236_size166_w500_h510.jpg)
+
+三苏祠中的雕塑，左为程夫人
+
+从苏轼姐弟出生到程夫人去世的二十二年间，任氏是在眉山的苏氏老家度过的。这二十多年，正是苏家由颓转盛，三苏先后发愤苦读之期。据《程夫人墓志铭》载：“程氏富，而苏氏极贫。夫人入门，执妇职，孝恭勤俭……（夫人）即罄出服玩鬻之以治生，不数年，遂为富家。府君由是得专志于学，卒成大儒。夫人喜读书，皆识其大义。轼、辙之幼也，夫人亲教之。”可知这二十年来，三苏特别是苏洵因要忙于功名，对于家事，颇难顾及。所以，夫人程氏需要内事外事一并处置。而任氏作为程夫人的贴身侍妾又兼为苏轼姐弟的乳母，在操持家务、养育孩童乃至张罗诸子的亲事上想必付出了不少辛劳。对苏轼来说，这也是他个人与乳母建立起亲密且深厚感情关系的主要时期。
+
+程夫人死时，任氏已将近半百之身。此后一直到苏洵去世的十年间，任氏处境的详情，无从稽考。程氏卒时，三苏尚在汴京，及至苏轼兄弟除丧出蜀，已是嘉祐四年（1059）。任氏是否一同随从苏氏父子出蜀，很难确言。嘉祐六年（1061），苏轼赴凤翔任签书凤翔府判官，妻王弗随之，而苏洵与苏辙则留居京师。（事见苏辙《栾城后集》卷一二《颍滨遗老传上》）《墓志铭》未言任氏跟从苏轼官于凤翔，亦不见这一时期三苏有关于眉山老家的记载，这很可能说明苏氏的家眷此时已迁到京师，任氏当在此列。治平二年（1065），苏轼妻王弗卒于京师。次年，苏洵亦卒于京师，苏轼兄弟始离京归蜀葬父。值得注意的是，王弗死时，苏轼长子迈年仅六七岁，而父丧期间苏轼又不得再娶，所以这三四年间苏迈的照看也当是由年近六旬的任氏负责。《墓志铭》言任氏“养视轼之子迈”，或尤指这一时期。
+
+任氏生命的最后一个阶段，是跟随苏轼在各地宦游度过的。苏轼在服丧期满后即回京任官，不久便出仕于杭州、密州、徐州和湖州，任氏都一并跟随。且在此期间，苏轼的二子迨和三子过相继出生，任氏当有养视之劳。这种跨越两代人之间的养育恩情，恐怕使得任氏早已不被苏家视为婢女，而是如家人一般的长辈，特别是孩子们更会如此看待任氏。元丰二年（1079），苏轼因遭御史弹劾，在湖州被捕。他在《黄州上文潞公书》（《苏轼文集》卷四八）回忆当日情景说：“轼始就逮赴狱，有一子稍长，徒步相随。其余守舍，皆妇女幼稚。至宿州，御史符下，就家取文书。州郡望风，遣吏发卒，围船搜取，老幼几怖死。”而此时任氏已是七十高龄，亲历如此横祸，身心所受打击可想而知。次年五月，苏轼谪至黄州，任氏亦同往。八月壬寅，任氏卒于黄州。考虑到苏家在黄州生活困顿，且又水土不服，任氏之死恐与此有关。
+
+十月壬午，任氏葬于黄州东阜的黄冈县北。苏轼亲自为其撰作并书写了墓志铭。这对一生鲜为他人作墓志的苏轼来说，已是罕见之举，足见他对任氏的深厚情感。（现存苏轼所作墓志铭计13篇，其中女性四篇，分别是亡妻王氏、侍妾朝云、乳母任氏、保母杨氏，而杨氏之墓志乃代苏辙所作）而且，苏轼在这段时间与友人的书信中也屡次提及此事。他称任氏为“老乳母”，言对其“悼念久之”、“悼念未衰”，以致“文字与书，皆不复作”。（分见《与王庆源书五》、《与王定国书八》、《与杜几先一首》、《答秦太虚书四》，俱收于《苏轼文集》）甚至在苏轼离开黄州之后，还曾写信请人专事照看任氏之坟，定期在坟前烧纸祭奠。他在《与潘彦明书九》（《苏轼文集》卷五三）谓：“两儿子新妇，各为老乳母任氏作烧化衣服几件，敢烦长者丁嘱一干人，令剩买纸钱数束，仍厚铺薪刍于坟前，一酹而烧之，勿触动为佳。恃眷念之深，必不罪。干浼，悚息！悚息！”这些生活中的细节一再透露出苏轼及其家人对于任氏的感念之深。而对于将任氏权葬于黄州，苏轼实际对此还有几分愧疚，并不如《墓志铭》所显露的那般豁达。
+
+以上，即是由《墓志铭》并旁及其他史料所见任氏的个人生命历程。在苏轼的笔下，任氏的一生主要经历了三个角色：苏轼母亲的婢女、苏轼姐弟的乳母和苏轼三子的保母，而这三个角色都是围绕苏家展开。任氏自入苏家一直到去世，前后五十三年，可谓“工巧勤俭，至老不衰”。说她把整个生命都贡献给了苏家，亦不为过。因此，唯有通过解读任氏与苏家的关系，才能对这位乳母的恩劳有更加贴合情景的感知与体察。
+
+历来研究这篇《墓志铭》者，大多是从苏轼的立场出发考察其行文风格以及个人家世。但若转换视角，站在乳母的立场，则可藉此充分感受墓志乃至历史书写的选择和建构。传统的历史书写大体遵循了这样两个原则：不为常人作传，不为常事下笔。这种记述体例在正史中表现得尤为明显。墓志相对史传而言，其记述的主体虽然更加广泛，但在记述事实的选择上则有过之而无不及。
+
+即以此篇《墓志铭》而言，学者曾指出：苏轼因囿于一代文风之影响，对墓志秉持了“录其大者”和“语不及私”的撰写原则，故行文甚为精简。（参柳立言《苏轼乳母任采莲墓志铭所反映的历史变化》，《中国史研究》2007年第1期）是故，以隐恶扬善为原则的墓志，注定只能透露出部分真相，透过墓志所见的墓主，多半也是不完全的个体。然而，最能打动人心的正是细节，历史的真相往往蕴藏于诸多细节之中。后人正是因为不清楚当时具体的细节如何，才会有各种各样的妄想和蠡测。
+
+此外，与一般墓志不同的是，苏轼的这篇《墓志铭》在情感的表达上也是极为“克制”，只是简单陈述了任氏对苏家的“恩劳”，没有表露出作者的过多感情。但如上所言，在同时期苏轼与友人的往来信函中却传达出了一番与此不同的“眷恋”之情。事实上，本应定位于私人属性的墓志铭在宋代早已公开流布，在社会上具有一定的展演性，因此，相对于友朋往来问候的书信更显公开。而这种场合的差异，或许正是塑造各自语境下不同情感表达的原因所在。
+
+总之，当一个长达七十二年的个体生命历程最后只能被一百来字所呈现时，我们凭何能够确保真正了解这个人，贴近这个生命？关于她的喜怒哀乐、悲欢离合，我们又究竟知道多少？更让人感到沉重的是，这些能够留下只言片语的文字记载者尚属幸运，更有无数参与到历史实践过程的个体被历史书写所淘汰、抛弃和遗忘。因此，我们必须认识到：历史的书写皆是有选择的表达，而真实的场景和生命则是细节充盈又变动不居的，根本无法用文字或图片来呈现或还原。
+
+这种与生俱来的限制似乎在史家追溯过往与还原史实的征途上构筑了一道巨大屏障，难以完全跨越。因而，史家所习知的仍是帝王将相构成的精英史，制度文物铸就的实体史，对于底层民众、边缘群体以及人们的心态、情感则不甚了了。但今人对此也非完全束手无策，我们仍可借助一些古今相通或相近的媒介，如地理环境、生活体验、人情世态、风俗习惯、心理思维、行为举止等，配合以观察视角的转化（如从以王朝国家为历史主体转向以人为历史主体），思维方式的调整（如强调关系思维的应用，尽量摒弃历史的后见之明），取材范围的扩大（对田野、物质、图像、口述等材料的利用）以及合理的想象、适当的移情来实现渐次趋近历史的真相和全貌。近来不少学者提倡研究大时代里的个体生命史，即已在朝着上述设想努力。而之所以能够如此，乃在于人永远处在历史的关联之中。所谓“历史”，正是过去与现在的不断对话。因此，生活在当下的我们依然能够从日常的实践和思考中不断获取感知过去的能力、灵感和经验。历史也正是在上述过程中得以永葆活力：在解决既有问题的同时又提出新的问题。
+
+原标题：《乳母任氏墓志铭》解读：苏轼乳母的一生

@@ -18,4 +18,22 @@
 
 ### 已核对
 
-- 国家统计局资料记载，1981年中国人口达到10亿。[国家统计局：控制人口增长成绩巨大](https://www.stats.gov.cn/zt_18555/ztfx/xzg50nxlfxbg/202303/t20230301_1920453.html) | [快照](../../../snapshots/af/af94be15c048.md)
+- 2022年12月7日，国务院联防联控机制综合组发布防疫“新十条”，取消对跨地区流动人员的核酸阴性证明和健康码查验，取消落地检。具备居家隔离条件的无症状感染者和轻型病例一般采取居家隔离。（来源：[国家卫健委：关于进一步优化落实新冠肺炎疫情防控措施的通知](https://www.nhc.gov.cn/xcs/zhengcwj/202212/15457b5897ba42c991e3ee3b1f1f4bed.shtml) | [快照](../../../snapshots/54/540014bd625a.md)）
+
+- 俄乌战场上，赫尔松市的控制权在2022年发生变化。11月11日，俄方宣布已从这座此前由俄军占领的州府撤军，乌军当天进入市区。撤军范围不包括整个赫尔松州。（来源：[美国之音：乌军进入赫尔松市](https://www.voachinese.com/a/ukraine-s-forces-enter-kherson-russian-stragglers-must-surrender-20221111/6830518.html) | [快照](../../../snapshots/5f/5f490f48ccdd.md)）
+
+- 2022年8月2日，时任美国国会众议长佩洛西到访台湾。中国外交部副部长谢锋当晚召见美国驻华大使伯恩斯，提出抗议。外交部于8月3日公布了这次交涉的情况。（来源：[外交部：召见美国驻华大使](https://www.mfa.gov.cn/wjbxw_new/202208/t20220803_10732681.shtml) | [快照](../../../snapshots/13/1312397234ae.md)）
+
+- “经风雨，见世面”出自毛泽东1943年11月29日在延安招待陕甘宁边区劳动英雄大会上的讲话《组织起来》。原话是“我们共产党员应该经风雨，见世面”，下文的“风雨”和“世面”都指群众斗争。原句中的主语是“我们共产党员”，没有限定为基层党员。（来源：[《毛泽东选集》电子版：《组织起来》](https://weiyinfu.github.io/MaoZeDongAnthology/074-%E7%BB%84%E7%BB%87%E8%B5%B7%E6%9D%A5.html) | [快照](../../../snapshots/56/566dbe57bb91.md)、[南方网转载中国档案资讯网：《组织起来》](https://gddazx.southcn.com/node_fc5cbeb1da/f1fa8f8544.shtml) | [快照](../../../snapshots/49/49f95e0b3b5a.md)）
+
+- 《2022新闻合订本》上篇于2022年12月30日播出，片尾说明选材来自“睡前消息编辑部”公众号和微博的每日新闻列表。本期所说“接下来还有两期”指中篇和下篇，分别于2023年1月1日和1月3日播出。（来源：[睡前消息第531期](https://raw.githubusercontent.com/BedtimeNewsStudio/BedtimeNews-Transcripts/main/contents/ShuiQianXiaoXi/0501-0600/0531.md) | [快照](../../../snapshots/55/551519198d11.md)、[睡前消息第532期](https://raw.githubusercontent.com/BedtimeNewsStudio/BedtimeNews-Transcripts/main/contents/ShuiQianXiaoXi/0501-0600/0532.md) | [快照](../../../snapshots/78/782abd03e154.md)、[睡前消息第533期](https://raw.githubusercontent.com/BedtimeNewsStudio/BedtimeNews-Transcripts/main/contents/ShuiQianXiaoXi/0501-0600/0533.md) | [快照](../../../snapshots/67/67772553a56c.md)）
+
+- 在牛顿力学中，物体所受合外力为零时，速度保持不变。质量一定、速度变化量相同，变化所用时间越短，平均合外力就越大。车祸中乘员的伤害还取决于身体如何受力。安全带让乘员随车减速，减少与车内物体的二次碰撞，并把力分散到肩、胸廓和骨盆等部位。（来源：[美国国家航空航天局格伦研究中心：牛顿运动定律](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/) | [快照](../../../snapshots/a0/a0d6b9dff732.md)、[美国公路安全保险协会：安全带](https://www.iihs.org/research-areas/seat-belts) | [快照](../../../snapshots/69/6901ac8ffa4e.md)）
+
+- 马督工在[第1011期](../1001-1100/1011.md)自述出生于1981年。国家统计局2024年9月20日发布的报告列出，1980年全国人口为9.87亿，1981年为10.0亿。节目所说的“10亿”是出生当年的全国人口概数。（来源：[国家统计局：新中国75年经济社会发展成就系列报告之十五](https://www.stats.gov.cn/zt_18555/ztfx/xzg75njjshfzcj/202409/t20240920_1956593.html) | [快照](../../../snapshots/c5/c54f74d1c21f.md)）
+
+- 节目在2022年末预计全年出生人口不足1000万，约为2016年的一半。国家统计局2023年1月公布的2022年全国出生人口为956万。2016年出生人口最初公布为1786万，七普后根据分年龄人口数据修订为1883万。按修订值算，2022年相当于2016年的50.8%。（来源：[国家统计局：2022年人口变动调查解读](https://www.stats.gov.cn/sj/sjjd/202302/t20230202_1896742.html) | [快照](../../../snapshots/41/41f56b937ab5.md)、[央视网报道国家统计局对七普数据的说明，千龙网转载](https://china.qianlong.com/2021/0517/5793637.shtml) | [快照](../../../snapshots/41/41e52ecfe56a.md)）
+
+- 2022年全国出生人口比上年少106万，同期年末总人口减少85万。国家统计局将出生人口减少归因于育龄妇女减少和生育水平下降两方面。当年15至49岁女性比上年少400多万，生育观念变化和婚育推迟等因素也影响了生育水平。（来源：[国家统计局：人口总量略有下降，城镇化水平继续提高](https://www.stats.gov.cn/sj/sjjd/202302/t20230202_1896742.html) | [快照](../../../snapshots/41/41f56b937ab5.md)）
+
+- 国家卫健委在2022年1月20日的发布会上指出，养育和教育成本高、托育服务不足会加重生育顾虑。调查中育龄妇女平均打算生育的子女数从2017年的1.76个降至2021年的1.64个。这是生育意愿指标，不能据此推断公立机构接替家庭监护是避免生育率下降的必要条件。（来源：[国家卫健委新闻发布会文字实录](https://www.nhc.gov.cn/xcs/c100122/202201/8a765ab11a474dffaca6128ca2bcdfa4.shtml) | [快照](../../../snapshots/80/8084becda478.md)）

@@ -1,0 +1,66 @@
+---
+source_url: "https://teamster.org/2023/07/weve-changed-the-game-teamsters-win-historic-ups-contract"
+captured_at: 2026-12-31T12:08:22Z
+title: "\"We've Changed the Game\": Teamsters Win Historic UPS Contract - International Brotherhood of Teamsters"
+tool: firecrawl
+---
+
+> **网页快照**：2026-12-31 12:08 UTC 抓取自 [原始页面](https://teamster.org/2023/07/weve-changed-the-game-teamsters-win-historic-ups-contract)（工具：firecrawl）。
+
+# "We've Changed the Game": Teamsters Win Historic UPS Contract - International Brotherhood of Teamsters
+
+### [Press Releases](https://teamster.org/category/press-releases/)
+
+# “We’ve Changed the Game”: Teamsters Win Historic UPS Contract
+
+#### 2023.07.25
+
+![20230703-ChangedGameRedx-IG (1)](https://teamster.org/wp-content/uploads/2023/07/20230703-ChangedGameRedx-IG-1-1264x1264.jpg)
+
+### Deal Results in Higher Wages, More Jobs, Equal Pay, A/C, MLK Day, Part-Time Rewards
+
+**Press Contact: Kara Deniz** Email: kdeniz@teamster.org
+
+(WASHINGTON) – Today, the Teamsters reached the most historic tentative agreement for workers in the history of UPS, protecting and rewarding more than 340,000 UPS Teamsters nationwide. The overwhelmingly lucrative contract raises wages for all workers, creates more full-time jobs, and includes dozens of workplace protections and improvements. The UPS Teamsters National Negotiating Committee unanimously endorsed the five-year tentative agreement.
+
+“Rank-and-file UPS Teamsters sacrificed everything to get this country through a pandemic and enabled UPS to reap record-setting profits. Teamster labor moves America. The union went into this fight committed to winning for our members. We demanded the best contract in the history of UPS, and we got it,” said Teamsters General President Sean M. O’Brien. “UPS has put $30 billion in new money on the table as a direct result of these negotiations. We’ve changed the game, battling it out day and night to make sure our members won an agreement that pays strong wages, rewards their labor, and doesn’t require a single concession. This contract sets a new standard in the labor movement and raises the bar for all workers.”
+
+“UPS came dangerously close to putting itself on strike, but we kept firm on our demands. In my more than 40 years in Louisville representing members at Worldport — the largest UPS hub in the country — I have never seen a national contract that levels the playing field for workers so dramatically as this one. The agreement puts more money in our members’ pockets and establishes a full range of new protections for them on the job,” said Teamsters General Secretary-Treasurer Fred Zuckerman. “We stayed focused on our members and fought like hell to get everything that full-time and part-time UPS Teamsters deserve.”
+
+“Rank-and-file members served on the committee for the first time, so we got to show up every day to support our fellow Teamsters and share their stories,” said Brandy Harris, a part-time UPS Teamster with Local 174 in Seattle and a member of the Teamsters National Negotiating Committee. “Our hard work has paid off — from those members and leaders negotiating for more at the table to my sisters and brothers building a credible strike threat around the country. Our union was organized and we were relentless. We’ve hit every goal that UPS Teamster members wanted and asked for with this agreement. It’s a ‘yes’ vote for the most historic contract we’ve ever had.”
+
+Highlights of the tentative 2023-2028 UPS Teamsters National Master Agreement include:
+
+- Historic wage increases. Existing full- and part-time UPS Teamsters will get $2.75 more per hour in 2023. Over the length of the contract, wage increases will total $7.50 per hour.
+
+- Existing part-timers will be raised up to no less than $21 per hour immediately, and part-time seniority workers earning more under a market rate adjustment would still receive all new general wage increases.
+
+- General wage increases for part-time workers will be double the amount obtained in the previous UPS Teamsters contract — and existing part-time workers will receive a 48 percent average total wage increase over the next five years.
+
+- Wage increases for full-timers will keep UPS Teamsters the highest paid delivery drivers in the nation, improving their average top rate to $49 per hour.
+
+- Current UPS Teamsters working part-time would receive longevity wage increases of up to $1.50 per hour on top of new hourly raises, compounding their earnings.
+
+- New part-time hires at UPS would start at $21 per hour and advance to $23 per hour.
+
+- All UPS Teamster drivers classified as 22.4s would be reclassified immediately to Regular Package Car Drivers and placed into seniority, ending the unfair two-tier wage system at UPS.
+
+- Safety and health protections, including vehicle air conditioning and cargo ventilation. UPS will equip in-cab A/C in all larger delivery vehicles, sprinter vans, and package cars purchased after Jan. 1, 2024. All cars get two fans and air induction vents in the cargo compartments.
+
+- All UPS Teamsters would receive Martin Luther King Day as a full holiday for the first time.
+
+- No more forced overtime on Teamster drivers’ days off. Drivers would keep one of two workweek schedules and could not be forced into overtime on scheduled off-days.
+
+- UPS Teamster part-timers will have priority to perform all seasonal support work using their own vehicles with a locked-in eight-hour guarantee. For the first time, seasonal work will be contained to five weeks only from November-December.
+
+- The creation of 7,500 new full-time Teamster jobs at UPS and the fulfillment of 22,500 open positions, establishing more opportunities through the life of the agreement for part-timers to transition to full-time work.
+
+- More than 60 total changes and improvements to the National Master Agreement — more than any other time in Teamsters history — and zero concessions from the rank-and-file.
+
+On July 31, representatives of the 176 UPS Teamster locals in the U.S. and Puerto Rico will meet to review and recommend the tentative agreement. All UPS rank-and-file members will receive a list of improvements in the contract. Locals will conduct member meetings and Teamsters will have several weeks to vote on the offer electronically. Member voting begins August 3 and concludes August 22.
+
+The UPS Teamsters National Master Agreement is the single largest private-sector collective bargaining agreement in North America.
+
+Founded in 1903, the Teamsters Union represents 1.2 million hardworking people in the U.S., Canada, and Puerto Rico. Visit [Teamster.org](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu7061146.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3D4tNED-2FM8iDZJQyQ53jATUcsZiLbJRNadTeGF65UTAXn3JDe0AGQx6ooIbLPzmo26VG0H5JqHw1xN7FIF8ufYZ1L5bgH79SQGtMYyST-2F8ZNU06ElIJmQRltt-2F9QYz5SI7Yyf0qbQKzf7HOCqGMJAOChVJDufJBt3g8IGtuNF0L9298R20yA2i5PWCUh49IrpkO0gPMRlsGl-2BKcKAoptXGQ1KFN-2BSBl-2BWr9H7GZmaL3cE9t-2FZ4-2BQ97m0p5XC5HnpOzZ6Q2fP6cJOx39isXs778vSvq3FLqGJhUsYJVGsohezZ5V8BNTZ4CRIm-2FIxtPgFQZytJe-2FO9sFzBrnvGtiG36uLjR-2BLxlYBJbO1SGfxcs4xTUMX0m08zvETsiq5YwA9YmVfU9OtJxfVrZSRvtOVa9-2FCJ3-2F9rX0eO8YoLY8z2K2pSl2RhziSuzFDYCHOB0FpKvuWifNf3czVhcXB6kPCnbrs6vplmePkfLMNozDByUUJFgZnLs9DKF0Ls4S3IsMq8ho-2FLmtK5feFWDjY1jADwLzmjxmxjfOvpDxZ2HM1kve4kuMdhNUpN5dljK4vQ9jIdRXqdOq0uo3LuKVG5-2BohHtJiopPDfIhTSHY8RFd3WbCJV1lDr63TZmvXHMknmrIUsztYC8tD6hlB19gJaOGtV3YBUwZVFXyzAnz8sP9fKDB6FKqEmaOSNiti-2FQNkh3819qdBNSmpistrT92wSt9L63NgQW5-2B534RtnZfKZa5THdIrov9A2ETOBrDjp-2FJcn2fPJhS8NF00T8jz5y3HcX0eK5fjGCHmdKooI8WgY4nt0t42jOA7AUN7d8eIxAHP0liX28SlWEKnZkVO0gLV8rIt87SoZx0V1-2FNgrpkxh7V9LdM3195xJuqTl42oJXP7GQ7SRryfM2aMTnXx7pJQxFobMlLek1sQCmPtfCsmJdl7pjxyMGmZuFvt-2BQKaccpUSWXzNjglDwRqxDAWp-2FdNqf6MCmE-2FjDgGsrDhkAJo2EVdgTchXrlCOBEIkyxpcYhSJNH0eUdzxNArCZOZHTix1rNh55NH9YVSaVUbxbC-2FTJ-2FRvMRAzzV6BeucUMRC-2Bloq6Nz5hOduTdPCTu3pRZ-2ByFaHwxH0A8t1Mxk2A1SYTVT5LAGGS3BLfekQRHmbahdvbKdHPy-2FEED-2Bo3jCRQLUywqFQO2nMwyAFernKgedzeYmrSIP9KLVo8lJTZ5Rmteu84NdC8EWV-2BG59zSvdhCXsIRNlPk0wEonsuVYn7mWJUX1sFqttF0pKsWVeIpbXuBrIhmSpAkQijSBMnZx-2Fa-2F21HtpKpFcj2czk0q-2B8MrIHcszOWDIrF57OF6-2BcmmQB-2FP22Yc4PEbOcbW-2B-2F3xnGFFycgqyzjVNDDeRmLpROt3kTEFDGt0A0QTxdoml-2FaJ4E8dgTDAyu-2BW-2By1wUg452kRHmhZxHyqk-2FbBrDDuB1nxh4BAoikmdNXlhh5RJ6ykjroV-2BsdMKUL0-2BmUrwg88V8E120ZHvEQVvZyB9S3pwfLdIhdGTNhmnXNxrBqYyySpJv-2Brw1MslvFtlWCDbFxOYyPYG6dBx0sG5ccmBZlo9M-2BTCT6-2FotjPaEivgZLAQtm-2F7VONuvL5Ai8aJuLL7jDoqv6-2BZc8qj0xH66lZYLh9DTSa2pmLVF1dH5N7vya2zK7CNYpreiLflImJfo04x-2FrwyOo40HXYKRyP4WPC278f4yxrsGlZ4nE8beqLjR6dzFJinO49OGnjvc2QIT0C4N3eFdOEQNNNnExG152VkR-2FXAz0EAaFdHM0RBYGZN3CEvljDDyLb9iAZMb8MOlXjUxGleNt70pwnbAp7rYh-2Bzpiu1yphp496p3rTe-2FcIGH2UvbqoKS06OsD3A6rRpxZ1D2DK5i1rnRj) to learn more and follow us on Twitter @Teamsters and on Facebook at [Facebook.com/teamsters](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu7061146.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3D4tNED-2FM8iDZJQyQ53jATUcsZiLbJRNadTeGF65UTAXn3JDe0AGQx6ooIbLPzmo26VG0H5JqHw1xN7FIF8ufYZ1L5bgH79SQGtMYyST-2F8ZNU06ElIJmQRltt-2F9QYz5SI7Yyf0qbQKzf7HOCqGMJAOChVJDufJBt3g8IGtuNF0L9298R20yA2i5PWCUh49IrpkO0gPMRlsGl-2BKcKAoptXGQ1KFN-2BSBl-2BWr9H7GZmaL3cE9t-2FZ4-2BQ97m0p5XC5HnpOzZ6Q2fP6cJOx39isXs778vSvq3FLqGJhUsYJVGsohezZ5V8BNTZ4CRIm-2FIxtPgFQZytJe-2FO9sFzBrnvGtiG36uLjR-2BLxlYBJbO1SGfxcs4xTWyEJ9BOnTMSstCyecgCZZqMnrCM6Pg57Zkia13F4Xe6zw6zVSn39MsgHcOx7erHrK3-2BA0BzA6SDzt0n-2BYPiz-2BBF9C8jH1KDH9-2FrUHqQc5TytVJ6iFKddrDAiDB2sK-2BYwxwqZgkCXmO7NeSN4yVXltqJ1DXkqGVgLqpc8fxzH0iALZpouOM4ndiVYK3BB3ZqppXTMQoV9YbqBw0MFC1wooW7tlrgnGSz3dbklMnkD3-2BJvqpk9iIV3LJUGU-2Fl2VO42G2KUIFHiwVS2aSdWf3xTSvDs7-2BHZ5BUEPkCsEhS36wUiDb2QZZ26U7Uj-2FJg3Q01-2FhRNxD0U-2FPifn8Zqiy26hAjZF3tOpx8CfS2P40Vg77vtVuBE7oNIF1LO5sK2KCbuLhBkUpyN-2FODZPR84lJ-2FfDqvRxJr-2BcTFITfveyleVpgZiCpBbYopJSp-2BZy-2BJtFbH-2FcVsWUnQTQhlJCA61hO133NYBRj-2BqvZprzIw7SwhZDP4Hx6CV9A2cepvnjukr-2BDk7TjQDCz5xYI7fbsgUcg84jDpIWkCbruKcfUqRMF2Avf0eES7C2YwGGPVX-2BWQ53QLsA9NhpiCLZnhgAB-2B7wolsu6MI38q-2Fr6IBAFYA4o-2BYGpskkgRUu24dupQr1X3syL-2F31Bh5KvKNBVWXfoY9E5pfDpvNCejqMM3ZlIo0LKTvxGyjpNOInogASBIGdq9luoFpbHkd-2BHc-2FYf8LsVif5q68x28i2ZvoKfsNidsZGGglE8N7PzePTEnKLs5Nv-2BLSWDyahf-2FtvwJplng72YhV4NT-2FzF6-2FUacrkjr6owbkAO7pst8e9qI6-2FJI8zu-2FC1MCcYDMv9h-2F-2FiEYrjbA-2B7ND9AyS7k8c5jVQzDm4LZ0N6HtVixCzPUgHqPrPXeDW-2Bj5IbVX3TRWqJiPqsAH9zcsYRSuKjGSgk5P67DQ7MWUnJ2Sd4cqn9D8pBR-2BhQTfdp1o7C9nP-2F909CgFABkZK58dp3WDgFN-2Fa5icvayYXfsgSnRURpZIXD7gXM3NhJcvAlYXO4M9BhTuSInykz3RA5PQvp83SZ1Mrkq2-2FRHfZxM-2B2o0OPlMm4zVhxPThMfs-2B9FosdCRAvCYr3-2F8kMCi7TBTPWVElxMaUnK5Ylj21Xd60UKJjLC6yoFvD5irlWg1P6r3Mg1r6Qx2jr3qoyiLtb06l57SAdNh2yvv9wc77R6Xbq02mwAHrfYUXac-2Fx5YbNshjHy7mmmrp9tihTdhu-2FeFXYP3dhHIV2WfYIxcCIyfxR0ERSSSGJQPnbmsPmeozhIbybhY9wx6nWC2eMrAn2guC286-2Fzqjg6Nz9EGx4AiA-2BPteWYRr7n9nVVS-2B2tmH3qC7KGQ0PC6gLFvKASktvECwSTl4Y6w7SxpNqco8VIRReMaPY-2BDV3uuo4VNMYOLmOHfTjJGpAABmlVFGjFjJ7-2Bp9hUDM6XayIVuEEccapWiMn32x4Wee4R0XoGPHnDL2EYFLmB1el5ujrSZTjGRfGr-2BQNB).
+
+[« Previous](https://teamster.org/2023/07/teamsters-local-386-ratifies-contract-at-california-dairies-inc/)[Next »](https://teamster.org/2023/07/teamsters-warn-of-impending-sour-cream-shortage-at-taco-bell/)

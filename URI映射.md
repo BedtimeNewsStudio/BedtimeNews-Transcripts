@@ -23,7 +23,7 @@ ChanJingPoBiJi/YYYY-MM-DD.md            →   产经破壁机YYYY-MM-DD
 ChanJingPoBiJi/YYYY-MM-DD.md            →   产经破壁机YYYY-MM-DD     （日期为 UTC 换算的北京日期；同日不同 BV 依次加 -b、-c 小写后缀——2026-09-21 用户裁定）
 ```
 
-通则覆盖 1731 篇；产经日期命名 230 篇；例外 22 篇；合计 1983 篇（= 全库文稿数，脚本已校验无遗漏）。
+通则覆盖 1732 篇；产经日期命名 230 篇；例外 22 篇；合计 1984 篇（= 全库文稿数，脚本已校验无遗漏）。
 
 **文稿互链 href 规则**：正文中引用其它文稿时，链接文字保留原文措辞
 （如「第274期」「睡前消息第二期」），href 用从当前文稿目录出发的相对路径，例：
@@ -980,7 +980,7 @@ ChanJingPoBiJi/YYYY-MM-DD.md            →   产经破壁机YYYY-MM-DD     （�
 | ShuiQianXiaoXi/misc/winterbreak2023-6.md | 寒假版6 |
 | ShuiQianXiaoXi/misc/winterbreak2023-essay.md | 寒假版随笔 |
 
-## 参考信息（695 篇）
+## 参考信息（696 篇）
 
 | URI | 标准化标题 |
 | --- | --- |
@@ -1678,6 +1678,7 @@ ChanJingPoBiJi/YYYY-MM-DD.md            →   产经破壁机YYYY-MM-DD     （�
 | CanKaoXinXi/0601-0700/0690.md | 参考信息690 |
 | CanKaoXinXi/0601-0700/0691.md | 参考信息691 |
 | CanKaoXinXi/0601-0700/0692.md | 参考信息692 |
+| CanKaoXinXi/0601-0700/0693.md | 参考信息693 |
 | CanKaoXinXi/0301-0400/0396-1.md | 参考信息396-1（下架版） |
 
 ## 高见（68 篇）
